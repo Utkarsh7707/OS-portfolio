@@ -23,7 +23,6 @@ const SKILLS = [
   { name: "SQL", icon: SiPostgresql, color: "#4169E1" },
   { name: "Tailwind", icon: SiTailwindcss, color: "#06B6D4" },
   { name: "Git", icon: SiGit, color: "#F05032" },
-  { name: "System Design", icon: FaNetworkWired, color: "#FFD700" },
   { name: "OS", icon: SiLinux, color: "#FCC624" },
 ];
 

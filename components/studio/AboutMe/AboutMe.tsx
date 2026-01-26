@@ -37,7 +37,8 @@ const SLIDES = [
     title: "Iron Therapy",
     subtitle: "Discipline",
     description: "The gym is my debugger. Lifting heavy weights resets the mental stack and builds the endurance needed for long coding sessions.",
-    bgImage: "/Slides/GYM.jpg", 
+    // UPDATED: Replaced local image with a generic gym/dumbbell Unsplash image
+    bgImage: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop", 
     icon: <FaDumbbell className="text-emerald-400" size={32} />,
     accent: "from-emerald-500 to-green-600"
   },
@@ -176,10 +177,6 @@ const AboutMe = () => {
             </div>
 
             {/* CONTENT LAYER */}
-            {/* Changes: 
-                1. Removed 'max-w-7xl' and 'mx-auto' -> Now uses 'w-full'
-                2. Reduced padding: 'px-4 md:px-10' (This pushes it much closer to the left)
-            */}
             <div className="relative z-20 h-full w-full px-4 md:px-10 flex flex-col justify-end md:justify-center items-start text-left pb-24 md:pb-0 pointer-events-none">
                 
                 <div className="max-w-3xl pointer-events-auto">
